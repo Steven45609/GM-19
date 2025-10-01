@@ -1,0 +1,93 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+footer {
+    margin-top: auto;
+    background-color: rgb(31, 190, 211);
+}
+
+#background-carousel {
+    height: 100%;
+}
+
+body{
+    font-family: 'Bell MT', 'Playfair Display', Georgia, serif;
+    background-color: #e2e2dcff;
+}
+
+#navbar {
+  transition: top 0.4s ease-in-out;
+}
+
+.navbar-nav .nav-link {
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: blue !important;
+  transform: scale(1.05);
+}
+
+.navbar-brand:hover {
+  opacity: 0.9;
+}
+
+.card-body {
+    height: 220px;
+    overflow-y: auto;
+}
+
+#background-carousel {
+  height: 645px;
+  overflow: hidden;
+}
+
+#background-carousel .carousel-item img {
+  height: 100vh;
+  object-fit: cover;
+}
+
+
+#navbar {
+  transition: top 0.4s ease-in-out;
+}
+
+.navbar {
+    z-index: 10; 
+    position: relative;
+}
+
+.card-img-top {
+  height: 350px;       
+  object-fit: cover;
+  border-top-left-radius: 0.10rem;
+  border-top-right-radius: 0.10rem;
+}
+
+.carousel-item img {
+    height: 450px;
+    object-fit: cover;
+    width: 50%;
+}
+
+#mainImage {
+  width: 3000%;    
+  max-height: 360px;     
+  object-fit: cover;     
+  border-radius: 8px;
+}
+
+.thumb {
+  width: 100%;          
+  height: 30px;         
+  object-fit: cover;     
+  border-radius: 6px;
+  cursor: pointer;
+}

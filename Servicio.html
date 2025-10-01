@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servicios - HOTEL GRAN MARQUÉZ</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-light position-fixed top-0 start-0 w-100 shadow-sm" id="navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center fw-bold text-dark" href="index.html">
+      <img src="Logo-Gran-Marquéz.svg" alt="Logo" width="40" height="40" class="me-2">
+      HOTEL GRAN MARQUÉZ
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav gap-2 align-items-lg-center">
+        <li class="nav-item">
+          <a class="nav-link text-dark fw-semibold" href="index.html">INICIO</a>
+        </li>
+        <li class="nav-item dropdown d-flex align-items-center">
+          <a class="nav-link text-dark fw-semibold" href="Habitaciones.html">
+            HABITACIONES
+          </a>
+          <a class="nav-link dropdown-toggle dropdown-toggle-split text-dark fw-semibold px-1" 
+              href="#" 
+              id="habitacionesDropdown" 
+              role="button" 
+              data-bs-toggle="dropdown" 
+              aria-expanded="false">
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="Simple.html">Simple</a></li>
+            <li><a class="dropdown-item" href="H.M con baño compartido.html">Matrimonial(con baño compartido)</a></li>
+            <li><a class="dropdown-item" href="Matrimonial.html">Matrimonial</a></li>
+            <li><a class="dropdown-item" href="Doble.html">Doble/Familiar/Triple</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-dark fw-semibold" href="Servicio.html">SERVICIO</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-dark fw-semibold" href="https://wa.link/u9j87k">RESERVA</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-dark fw-semibold" href="Ubicacion.html">UBICACIÓN</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<br>
+<br>
+<section class="py-5 bg-light">
+  <div class="container text-center">
+    <h1 class="fw-bold text-black mb-4">Nuestros Servicios</h1>
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body text-center">
+            <i class="bi bi-wifi fs-1 text-primary"></i>
+            <h5 class="card-title mt-3">Conexión a Wifi</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body text-center">
+            <i class="bi bi-film fs-1 text-primary"></i>
+            <h5 class="card-title mt-3">Netflix Gratis</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body text-center">
+            <i class="bi bi-tv fs-1 text-primary"></i>
+            <h5 class="card-title mt-3">HBO Max Gratis</h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body text-center">
+            <i class="bi bi-car-front-fill fs-1 text-primary"></i>
+            <h5 class="card-title mt-3">Cochera Privada</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body text-center">
+            <i class="bi bi-shield-lock-fill fs-1 text-primary"></i>
+            <h5 class="card-title mt-3">Seguridad 24/7</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body text-center">
+            <i class="bi bi-person-check-fill fs-1 text-primary"></i>
+            <h5 class="card-title mt-3">Atención Personalizada</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col mx-auto">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body text-center">
+            <i class="bi bi-gift-fill fs-1 text-primary"></i>
+            <h5 class="card-title mt-3">Cortesías Especiales</h5>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="fs-5 mt-5">¡Disfruta de todos estos servicios durante tu estadía con nosotros!</p>
+  </div>
+</section>
+<section class="py-5">
+  <div class="container">
+    <div id="carouselExample" class="carousel slide shadow rounded overflow-hidden">
+      <div class="carousel-inner" data-bs-ride="carousel" id="bgCarousel">
+        <div class="carousel-item active">
+          <img src="Netflix.jpg" class="d-block w-100" alt="Netflix">
+        </div>
+        <div class="carousel-item">
+          <img src="HBO MAX.jpg" class="d-block w-100" alt="HBO">
+        </div>
+        <div class="carousel-item">
+          <img src="Cochera GRAN MARQUEZ.jpeg" class="d-block w-100" alt="Cochera">
+        </div>
+        <div class="carousel-item">
+          <img src="Seguridad por 24hrs.png" class="d-block w-100" alt="Seguridad">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="text-white text-center py-4">
+  <div class="container">
+    <p class="mb-2">&copy; 2025 Hotel GRAN MARQUÉZ | Todos los derechos reservados</p>
+    <div class="d-flex flex-column flex-md-row justify-content-center align-items-center gap-3">
+      <a href="https://www.facebook.com/HotelGranMarquez.Ilo/" class="text-white text-decoration-none">
+        <i class="bi bi-facebook"></i> Facebook
+      </a>
+      <span><i class="bi bi-telephone"></i> +051 978 030021</span>
+      <span><i class="bi bi-telephone-fill"></i> 053-630038</span>
+      <a href="mailto:granmarquez.adm@hotmail.com" class="text-white text-decoration-none">
+        <i class="bi bi-envelope"></i> granmarquez.adm@hotmail.com
+      </a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
